@@ -1,6 +1,7 @@
 Before start, Forsim is not published, it is still in development sage.  Do not use it for defferent than private purposes before it will be described, tested and recenzed (till next summer if everything goes well). It is main part of my diploma thesis, so doing almost anything with it before my defence (late spring 2015) could possibly cause me lot of troubles.
 
 Thanks
+
 Slim
 
 # Intro
