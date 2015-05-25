@@ -8,22 +8,26 @@ The distribution of these events is with respect to the probability vector $\mat
 The probability of splitting two loci by recombination (recombination rate) can be computed through Haldane's mapping function~\cite{haldane1919}. 
 Suppose that loci $L_m$ and $L_n$ are on the same chromosome at positions $m$ and $n$. 
 The probability $P_{sep}$ of one chiasma to separate these loci is then
-\begin{equation}
-P(L_m,L_n|\text{1 chiasma}) = P_{sep} = \sum_{i = min\{m, n\}}^{max\{m, n\} - 1} p_i
-\end{equation}
+
+<math> P(L_m,L_n|\text{1 chiasma}) = P_{sep} = \sum_{i = min\{m, n\}}^{max\{m, n\} - 1} p_i </math>
+
 and the probability of these two loci to be separated by recombination event is
-\begin{equation} \label{haldaneMapFction}
+
+<math>
 	r = P(L_m,L_n) = \sum_{k=0}^{\infty} \frac{ \lambda^k}{k!}e^{-\lambda} 
 	\sum_{\substack{l=0 \\ l \text{ odd}}}^{k}
 	{k\choose l} P_{sep}^l (1-P_{sep})^{k-l},
-\end{equation}
-where $\lambda$ is the parameter mean number of chismata.
+</math>
+
+where <math>\lambda </math> is the parameter mean number of chismata.
 The equation for the default probability vector is
-\begin{equation}
+
+<math>
 	\sum_{k=0}^{\infty} \frac{ \lambda^k}{k!}e^{-\lambda} 
 	\sum_{\substack{l=0 \\ l \text{ odd}}}^{k}
-	{k\choose l} \left( \frac{|m-n|}{L - 1} \right) ^l \left( 1 - \frac{|m-n|}{L - 1} \right) ^{k-l},
-\end{equation}
+	{k\choose l} \left( \frac{|m-n|}{L - 1} \right) ^l \left( 1 - \frac{|m-n|}{L - 1} \right) ^{k-l}
+</math>,
+
 the fitness of an individual is computed using an epistatic model.
 The fitness is
 
