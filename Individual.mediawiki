@@ -27,7 +27,7 @@ The equation for the default probability vector is
 the fitness of an individual is computed using an epistatic model.
 The fitness is
 
-<math> f(x) = 1 - s(4x[1-x]^\beta), <math\>
+<math> f(x) = 1 - s(4x[1-x]^\beta)</math>,
 
 where parameter $\beta$ sets the strength of the epistatic effect, $s$ is selection pressure against maximally admixed individuals and $x$ is the hybrid index\footnote{The function is symmetrical around proportion $0.5$, 
 therefore, which population is labeled by zero and which is labeled by one is irrelevant, when the hybrid index is computed.
