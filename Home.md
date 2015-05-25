@@ -1,4 +1,4 @@
-Forsim is software for forward simulations of genome admixture on the hybrid zone written in [[C++|http://en.wikipedia.org/wiki/C%2B%2B]]. The idea is to have friendly environment for simulations in command line application.
+Forsim is software for forward simulations of genome admixture on [[hybrid zones|http://en.wikipedia.org/wiki/Hybrid_zone]] written in [[C++|http://en.wikipedia.org/wiki/C%2B%2B]]. The idea is to have friendly environment for simulations in command line application.
 The own visualization engine based on [[g2|http://sourceforge.net/projects/g2/]] library is under construction. The visualization and analysis of the output is based on [[R|http://www.r-project.org/]] scripts provided in separated repository so far.
 
 Hierarchically ordered classes [[Chromosome]], [[Individual]], [[Deme]] and [[Universe]] are implemented as core units of the program. 
