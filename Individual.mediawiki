@@ -1,0 +1,33 @@
+All individuals are considered diploid, thus Individual is matrix of chromosomes with two rows and number of columns set by parameter number of chromosomes ($C$).
+
+The class Individual has a method which creates a haploid gamete.
+Number of recombination events per chromosome pair is drawn from the Poisson distribution with $\lambda$ set by parameter mean number of chiasmata ($\lambda$).
+% \footnote{The $r$ in Section~\ref{multilocusmodel} denoted frequency of recombination between adjacent loci, 
+% $r$ in this section corresponding to $R$ of Section~\ref{multilocusmodel}} 
+The distribution of these events is with respect to the probability vector $\mathbf{p}$.
+The probability of splitting two loci by recombination (recombination rate) can be computed through Haldane's mapping function~\cite{haldane1919}. 
+Suppose that loci $L_m$ and $L_n$ are on the same chromosome at positions $m$ and $n$. 
+The probability $P_{sep}$ of one chiasma to separate these loci is then
+\begin{equation}
+P(L_m,L_n|\text{1 chiasma}) = P_{sep} = \sum_{i = min\{m, n\}}^{max\{m, n\} - 1} p_i
+\end{equation}
+and the probability of these two loci to be separated by recombination event is
+\begin{equation} \label{haldaneMapFction}
+	r = P(L_m,L_n) = \sum_{k=0}^{\infty} \frac{ \lambda^k}{k!}e^{-\lambda} 
+	\sum_{\substack{l=0 \\ l \text{ odd}}}^{k}
+	{k\choose l} P_{sep}^l (1-P_{sep})^{k-l},
+\end{equation}
+where $\lambda$ is the parameter mean number of chismata.
+The equation for the default probability vector is
+\begin{equation}
+	\sum_{k=0}^{\infty} \frac{ \lambda^k}{k!}e^{-\lambda} 
+	\sum_{\substack{l=0 \\ l \text{ odd}}}^{k}
+	{k\choose l} \left( \frac{|m-n|}{L - 1} \right) ^l \left( 1 - \frac{|m-n|}{L - 1} \right) ^{k-l},
+\end{equation}
+the fitness of an individual is computed using an epistatic model.
+The fitness is
+
+<math> f(x) = 1 - s(4x[1-x]^\beta), <math\>
+
+where parameter $\beta$ sets the strength of the epistatic effect, $s$ is selection pressure against maximally admixed individuals and $x$ is the hybrid index\footnote{The function is symmetrical around proportion $0.5$, 
+therefore, which population is labeled by zero and which is labeled by one is irrelevant, when the hybrid index is computed.
