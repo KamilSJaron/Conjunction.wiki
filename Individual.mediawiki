@@ -13,7 +13,7 @@ and the probability of these two loci to be separated by recombination event is
 
 <math>
 	r = P(L_m,L_n) = \sum_{k=0}^{\infty} \frac{ \lambda^k}{k!}e^{-\lambda} 
-	\sum_{\substack{l=0 \\ l \text{ odd}}}^{k}
+	\sum_{{l=0 \\ l \text{ odd}}}^{k}
 	{k\choose l} P_{sep}^l (1-P_{sep})^{k-l},
 </math>
 
@@ -31,5 +31,5 @@ The fitness is
 
 <math> f(x) = 1 - s(4x[1-x]^\beta)</math>,
 
-where parameter <math> \beta </math> sets the strength of the epistatic effect, <math> s </math> is selection pressure against maximally admixed individuals and <math> x </math> is the hybrid index\footnote{The function is symmetrical around proportion 0.5, 
+where parameter <math> \beta </math> sets the strength of the epistatic effect, <math> s </math> is selection pressure against maximally admixed individuals and <math> x </math> is the hybrid index. The function is symmetrical around proportion 0.5, 
 therefore, which population is labeled by zero and which is labeled by one is irrelevant, when the hybrid index is computed.
