@@ -1,13 +1,11 @@
-All individuals are considered diploid, thus Individual is matrix of chromosomes with two rows and number of columns set by parameter number of chromosomes ($C$).
+All individuals are considered diploid, thus Individual is matrix of chromosomes with two rows and number of columns set by parameter number of chromosomes (<math> C </math>).
 
 The class Individual has a method which creates a haploid gamete.
-Number of recombination events per chromosome pair is drawn from the Poisson distribution with $\lambda$ set by parameter mean number of chiasmata ($\lambda$).
-% \footnote{The $r$ in Section~\ref{multilocusmodel} denoted frequency of recombination between adjacent loci, 
-% $r$ in this section corresponding to $R$ of Section~\ref{multilocusmodel}} 
-The distribution of these events is with respect to the probability vector $\mathbf{p}$.
-The probability of splitting two loci by recombination (recombination rate) can be computed through Haldane's mapping function~\cite{haldane1919}. 
-Suppose that loci $L_m$ and $L_n$ are on the same chromosome at positions $m$ and $n$. 
-The probability $P_{sep}$ of one chiasma to separate these loci is then
+Number of recombination events per chromosome pair is drawn from the Poisson distribution with $\lambda$ set by parameter mean number of chiasmata (<math>\lambda</math>).
+The distribution of these events is with respect to the probability vector <math> \mathbf{p} </math>.
+The probability of splitting two loci by recombination (recombination rate) can be computed through Haldane's mapping function. 
+Suppose that loci <math> L_m </math> and <math> L_n </math> are on the same chromosome at positions $m$ and <math> n </math>. 
+The probability <math> P_{sep} </math> of one chiasma to separate these loci is then
 
 <math> P(L_m,L_n|\text{1 chiasma}) = P_{sep} = \sum_{i = min\{m, n\}}^{max\{m, n\} - 1} p_i </math>
 
@@ -33,5 +31,5 @@ The fitness is
 
 <math> f(x) = 1 - s(4x[1-x]^\beta)</math>,
 
-where parameter $\beta$ sets the strength of the epistatic effect, $s$ is selection pressure against maximally admixed individuals and $x$ is the hybrid index\footnote{The function is symmetrical around proportion $0.5$, 
+where parameter <math> \beta </math> sets the strength of the epistatic effect, <math> s </math> is selection pressure against maximally admixed individuals and <math> x </math> is the hybrid index\footnote{The function is symmetrical around proportion 0.5, 
 therefore, which population is labeled by zero and which is labeled by one is irrelevant, when the hybrid index is computed.
