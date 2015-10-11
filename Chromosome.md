@@ -7,7 +7,8 @@ The initial state is represented as a junction with index zero.
 
 The recombinational map position of the loci on the chromosome can be set using parameter probability vector 
 
-<math> p = (p_1, p_2, ... , p_{L+1}) </math>, 
+
+![equation](http://mathurl.com/q4942ry.png), 
 
 which defines the probabilities of [[recombination]]. 
 The possibility of occurrence of chiasma before the first and after the last locus is also considered, 
