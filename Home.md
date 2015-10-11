@@ -3,7 +3,7 @@ The own visualization engine based on [[g2|http://sourceforge.net/projects/g2/]]
 
 Hierarchically ordered classes [[Chromosome]], [[Individual]], [[Deme]] and [[Universe]] are implemented as core units of the program. 
 
-Input parameters are read from the file “setting.txt”, 
+Input parameters are read from the file “[[setting.txt|setting]]”, 
 which is expected to be found in the directory where the simulation runs. 
 According notational conventions, the discrete parameters are upper case and continuous are lower case.
 
