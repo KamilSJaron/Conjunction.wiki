@@ -1,4 +1,3 @@
-# Setting
 Setting of simulator is based on presence of plain text setting file in working directory. The [[template|https://github.com/KamilSJaron/conjunction/blob/master/setting.txt]] with default values of simulator is included in the repository.
 
 ## Syntax
@@ -15,7 +14,7 @@ Sets the number of loci per chromosome.
 Sets the number of chromosomes per individual
 
 `LAMBDA = <real>`
-Sets the mean value of [[Poisson distribution|https://en.wikipedia.org/wiki/Poisson_distribution]] generating number of chiasmata per recombination event. The recombination rate between two loci of known distance can be computed using this parameter using Haldane mapping function [[ref needed]].
+Sets the mean value of [[Poisson distribution|https://en.wikipedia.org/wiki/Poisson_distribution]] generating number of chiasmata per recombination event. The recombination rate between two loci of known distance can be computed using this parameter using Haldane mapping function [[Individual]].
 
 `SELECTIONpressure = <real>`
 Sets the difference of fitness between completely admixed individuals and the native ones. Values out of range from 0 to 1 are meaningless.
