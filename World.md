@@ -1,0 +1,11 @@
+This class handles creation of the environment, [[migration]] and parsing and saving the simulation output.
+
+The behavior of up down borders and left right borders on the edge of the grid of [[demes|deme]] is described using user-defined parameters. There are several ways to handle borders on the edges of the defined world. The emigrants of an extending border are pure natives of population A (left) or B (right). If any non-pure A or B [[individual]] emigrating out of the defined world, a new column of demes is created. The behavior of a population border is similar to the extending border with only difference, all migrants crossing population border exit simulated world. All emigrants attempting to leave the universe through reflective edge return to the deme at which they have started. A wrapping edge connecting the ﬁrst deme in row or column with the last as neighbors, allowing eg simulation on a torus. Edge behavior is defined though two parameters only; Type of Up-Down edges and type of Left-Right edges.
+
+### dispersal
+
+Implementation of [[migration]] ﬁxes the scale of dispersal σ in a given spatial dimension. Migration is symmetrical, so the expectation for displacement X is E[X] = 0, then for a one dimensional simulation standard deviation of the parent offspring position (σ) is
+
+[eq](http://mathurl.com/gwexe3k.png)
+
+where pi is probability of an individual moving to position −1 or 1 respectively.
