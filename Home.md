@@ -1,11 +1,25 @@
-Forsim is software for forward simulations of genome admixture on [[hybrid zones|http://en.wikipedia.org/wiki/Hybrid_zone]] written in [[C++|http://en.wikipedia.org/wiki/C%2B%2B]]. The idea is to have friendly environment for simulations in command line application.
-The own visualization engine based on [[g2|http://sourceforge.net/projects/g2/]] library is under construction. The visualization and analysis of the output is based on [[R|http://www.r-project.org/]] scripts provided in separated repository so far.
+# Conjunction
 
-Hierarchically ordered classes [[Chromosome]], [[Individual]], [[Deme]] and [[Universe]] are implemented as core units of the program. 
+ is simulator of secondary **con**tact based on Fisher's **junction** representation of genome admixture written in [[C++|http://en.wikipedia.org/wiki/C%2B%2B]]. This project has started as [[master project|http://is.muni.cz/th/376090/prif_m/thesis_jaron_zadani.pdf]] called forsim (forward simulator). The body of thesis is written in English, but official pages at the beginning are according to rules of Masaryk University in Czech.
+
+## Install
+
+The simulator is not using external libraries, just standard C and C++. Therefore, writing to terminal in the folder of the project
+
+`make`
+
+should compile the simulator.
+
+## Usage
 
 Input parameters are read from the file “[[setting.txt|setting]]”, 
 which is expected to be found in the directory where the simulation runs. 
-According notational conventions, the discrete parameters are upper case and continuous are lower case.
+
+`./conjunction 1> sim_summary.out 2> sim_log.err`
+
+The log is printed to standard error stream (sim_log.err), the summary of simulation is printed to standard output stream (sim_summary.out). Detailed outputs are saved to files according to the setting.
+
+## Principles
 
 The environment for simulation is initiated as a set of demes, once the parameters are loaded. 
 Then, the simulation consists of three repetitively executed steps considered as one generation: 
@@ -18,10 +32,11 @@ Migration is exchange of individuals between neighboring demes,
 but selection and reproduction are done independently in each deme. 
 These three steps are executed repeatedly until the desired number of generations is reached. 
 
-Random numbers of uniform distribution are generated through the standard C++ pseudo random number generator with an initial seed defined by the user, 
-using parameter [[SEED]].
-Random numbers from Poisson distribution are generated through standard random engine library, 
-which uses its own sequence, 
-but it is initiated by the seed of the generator of uniform numbers incremented by one, 
-hence both generators have different and independent series of numbers.
-Therefore, the reproducibility of every simulation is ensured.
+## implementation
+
+Hierarchically ordered classes [[Chromosome]], [[Individual]], [[Deme]] and [[World]] are implemented as core units of the program. 
+
+All random numbers are generated through the standard C++ pseudo random number generator with an initial seed defined by the user, using parameter [[SEED]]. Therefore, the reproducibility of every simulation is ensured.
+
+The visualization and analysis of the output is based on [[R|http://www.r-project.org/]] scripts provided in separated repository so far.
+
