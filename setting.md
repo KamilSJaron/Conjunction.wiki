@@ -46,7 +46,7 @@ The standard error stream contains information about performance, standard outpu
 
 ## Output setting
 
-The summary and log will be always printed to standard output stream and the standard error stream respectively. However, various types of output could be captured during the time of simulation using following parameters.
+The summary and log will be always printed to standard output stream and the standard error stream respectively. However, various types of [[output]] could be captured during the time of simulation using following parameters.
 
 `NUMBERofSAVES = <int>`
 The number of saves and summary reports during simulation. When the number is higher than one, the saves are equally distributed to number of generations of simulation. For example, 3 saves of 300 generations simulation will results in save of one file after 100 generations, 200 generations and in the end of the simulations.
