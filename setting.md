@@ -1,11 +1,22 @@
-Setting of simulator is based on presence of plain text setting file in working directory. The [[template|https://github.com/KamilSJaron/conjunction/blob/master/setting.txt]] with default values of simulator is included in the repository.
+The software is implemented as a command line application. More than ten parameters are
+needed for definition of all properties of a simulation and hence it would not be convenient
+for the user to set them through the command line.
 
-## Syntax
-The # is the comment symbol, everything after # will be ignored. The syntax is "NAMEofPARAMETER = VALUE;". All variables are listed in the template available in repository. The range of the reasonable values is in comment after every parameter {min,max}. Values out of recommended range are allowed.
+This is resolved using plain text file named “setting.txt”, which is expected to carry all parameters in format
+
+`PARAMETER_name = value`
+
+and prefix symbol # is used for comments. Performance of more simulations per one run
+of the software is facilitated using vector notation of up to three of the parameters. When a value of one of the
+parameters is replaced by a vector of values, the simulation will
+be performed for all values of vector. Vectors are expected in format [v1, ... , vn] or
+[v1; ... ; vn].  Vector notation is not allowed for parameters `NUMBERofGENERATIONS` and `SEED`.
+
+See an [[example|https://github.com/KamilSJaron/conjunction/blob/master/setting.txt]] with default values in the repository.
 
 ## Parameters
 
-### Chromosome, Individual, Deme and World setting
+Parameters connected to general mechanism of simulations specifying properties of [[Chromosome]], [[Individual]], [[Deme]] and [[World]] setting
 
 `LOCI = <int>`
 Sets the number of loci per chromosome.
