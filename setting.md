@@ -66,6 +66,6 @@ This defines the world, where the simulation will be performed.
 	
 `WORLDdefinition -quick = '<string>' <int>`
 
-World defined using a `-quick` flag allows user to define world with minimal needed parameters. Templates are `HybridZone`,`LowMigrationBazykin` and `InfInf`,`Arena` and the `<int>` is number of demes per column, nothing, number of demes in both rows and columns and nothing respectively. Complete description of all [[templates]] is in separate page. For the interface reading setting is important to put here string in simple quotes: `''`.
+World defined using a `-quick` flag allows user to define world with minimal needed parameters. Templates are `HybridZone`,`LowMigrationBazykin` and `InfInf`,`Arena` and the `<int>` is number of demes per column, nothing, number of demes in both rows and columns and nothing respectively. Complete description of all [[World templates]] is in separate page. For the interface reading setting is important to put here string in simple quotes: `''`.
 
 The flag `-standard` activates a [[Standard description of the World]].
