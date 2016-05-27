@@ -8,7 +8,7 @@ The simulator is not using external libraries, just standard C and C++. Therefor
 
 `make`
 
-should compile the simulator.
+should compile the simulator. The binary of the simulator is now prepared to use. 
 
 ## Usage
 
@@ -36,7 +36,7 @@ These three steps are executed repeatedly until the desired number of generation
 
 Hierarchically ordered classes [[Chromosome]], [[Individual]], [[Deme]] and [[World]] are implemented as core units of the program. 
 
-All random numbers are generated through the standard C++ pseudo random number generator with an initial seed defined by the user, using parameter [[SEED]]. Therefore, the reproducibility of every simulation is ensured.
+All random numbers are generated through the standard C++ pseudo random number generator with an initial seed defined by the user, using parameter `SEED`. Therefore, the reproducibility of every simulation is ensured.
 
 The visualization and analysis of the output is based on [[R|http://www.r-project.org/]] scripts provided in separated repository so far.
 
