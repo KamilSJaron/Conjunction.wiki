@@ -6,6 +6,6 @@ The behavior of up down borders and left right borders on the edge of the grid o
 
 Implementation of [[migration]] ﬁxes the scale of dispersal σ in a given spatial dimension. Migration is symmetrical, so the expectation for displacement X is E[X] = 0, then for a one dimensional simulation standard deviation of the parent offspring position (σ) is
 
-[eq](http://mathurl.com/gwexe3k.png)
+![eq](http://mathurl.com/gwexe3k.png)
 
 where pi is probability of an individual moving to position −1 or 1 respectively.
