@@ -2,11 +2,11 @@ Implementation of migration follows the “stepping stone” model. The proporti
 
 On following schemes the full migration model is visualized for deme with index one. Each square represents one deme. Half of every deme is split to equally sized parts and migrates to neighboring demes every generation. The same number of immigrants arrive from neighbors.
 
-[1d scheme](https://github.com/KamilSJaron/conjunction/files/286609/migration1D.pdf)
+<img src="https://cloud.githubusercontent.com/assets/8181573/15645144/c908c098-264e-11e6-9581-bb3825710cfa.png" width="320">
 
 Scheme for the chain of demes (dimension is 1).
 
-[2d scheme](https://github.com/KamilSJaron/conjunction/files/286611/migration.pdf)
+<img src="https://cloud.githubusercontent.com/assets/8181573/15645141/c6d8b74c-264e-11e6-9686-5168e807d2d9.png" width="320">
 
 Scheme for the mail of demes (dimension is 2).
 
