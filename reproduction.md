@@ -10,4 +10,4 @@ where ![eq](http://mathurl.com/h4p7zxs.png) is a fitness of the individual j in 
 
 where g{k−1} = 0 in case ![](http://mathurl.com/hbh45wd.png) < g1 and gl−1 = 0 in case ![](http://mathurl.com/jnp9cqh.png) < g1 respectively. This procedure is analogous to generating random points in the squared space of all possibilities of parents pairs.
 
-FIGURE
+<img src="https://cloud.githubusercontent.com/assets/8181573/15645399/13ea37da-2650-11e6-8aff-5262c8daa3dd.png" width="520">
