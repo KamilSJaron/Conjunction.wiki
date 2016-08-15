@@ -19,6 +19,10 @@ which is expected to be found in the directory where the simulation runs.
 
 The log is printed to standard error stream (sim_log.err), the summary of simulation is printed to standard output stream (sim_summary.out). Detailed outputs are saved to files according to the setting.
 
+The output can be easily parsed in [[R|http://www.r-project.org/]] using package [ConjunctionStats](https://github.com/KamilSJaron/ConjunctionStats)
+
+Several examples can be found in repository [ConjunctionExamples](https://github.com/KamilSJaron/ConjunctionExamples). Examples are simulations with known analytical results, therefore it serves as verification of the correct implementation of Conjunction.
+
 ## Principles
 
 The environment for simulation is initiated as a set of demes, once the parameters are loaded. 
@@ -32,11 +36,8 @@ Migration is exchange of individuals between neighboring demes,
 but selection and reproduction are done independently in each deme. 
 These three steps are executed repeatedly until the desired number of generations is reached. 
 
-## implementation
+## Implementation
 
-Hierarchically ordered classes [[Chromosome]], [[Individual]], [[Deme]] and [[World]] are implemented as core units of the program. 
+Hierarchically ordered classes [[Chromosome]], [[Individual]], [[Deme]] and [[World]] are implemented as core units of the program.
 
 All random numbers are generated through the standard C++ pseudo random number generator with an initial seed defined by the user, using parameter `SEED`. Therefore, the reproducibility of every simulation is ensured.
-
-The visualization and analysis of the output is based on [[R|http://www.r-project.org/]] scripts provided in separated repository so far.
-
