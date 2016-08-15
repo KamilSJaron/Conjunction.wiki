@@ -6,18 +6,32 @@
 
 The simulator is not using external libraries, just standard C and C++. Therefore, writing to terminal in the folder of the project
 
-`make`
+```sh
+make
+```
 
-should compile the simulator. The binary of the simulator is now prepared to use. 
+should compile the simulator. The binary of the simulator is now prepared to use. If you want the simulator to be installed in your system, move binary to one of folders included in environmental variable `PATH`, for instance
+
+```sh
+sudo mv conjunction /usr/local/bin/
+```
+
+or add path to simulator in `PATH` (you have to replace `<path_to_simulator>` by the actual path to conjunction)
+
+```sh
+export PATH=$PATH:<path_to_simulator>
+```
 
 ## Usage
 
-Input parameters are read from the file “[[setting.txt|setting]]”, 
-which is expected to be found in the directory where the simulation runs. 
+Input parameters are read from the “[[setting.txt|setting]]” file. 
+The filename of the [[setting]] is the only parameter that `conjunction` binary takes, if no parameter is provided `conjunction` will try to load file `setting.txt`.
 
-`./conjunction 1> sim_summary.out 2> sim_log.err`
+```sh
+./conjunction [setting.txt] 1> sim_summary.out 2> sim_log.err
+```
 
-The log is printed to standard error stream (sim_log.err), the summary of simulation is printed to standard output stream (sim_summary.out). Detailed outputs are saved to files according to the setting.
+The log is printed to standard error stream (`sim_log.err`), the summary of simulation is printed to standard output stream (`sim_summary.out`). Detailed outputs are saved to files according to the setting.
 
 The output can be easily parsed in [[R|http://www.r-project.org/]] using package [ConjunctionStats](https://github.com/KamilSJaron/ConjunctionStats)
 
@@ -41,3 +55,5 @@ These three steps are executed repeatedly until the desired number of generation
 Hierarchically ordered classes [[Chromosome]], [[Individual]], [[Deme]] and [[World]] are implemented as core units of the program.
 
 All random numbers are generated through the standard C++ pseudo random number generator with an initial seed defined by the user, using parameter `SEED`. Therefore, the reproducibility of every simulation is ensured.
+
+The test is executed by `make test`. It is not complete, only several tests are implemented in `./test/*.cpp`. I do not require to implement a test for every function, however changes of the code should not broke tests which are currently passing and all basic functions which are repetitively used should have a test.
