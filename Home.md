@@ -28,7 +28,7 @@ Input parameters are read from the “[[setting.txt|setting]]” file.
 The filename of the [[setting]] is the only parameter that `conjunction` binary takes, if no parameter is provided `conjunction` will try to load file `setting.txt`.
 
 ```sh
-./conjunction [setting.txt] 1> sim_summary.out 2> sim_log.err
+conjunction [setting.txt] 1> sim_summary.out 2> sim_log.err
 ```
 
 The log is printed to standard error stream (`sim_log.err`), the summary of simulation is printed to standard output stream (`sim_summary.out`). Detailed outputs are saved to files according to the setting.
