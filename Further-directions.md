@@ -18,4 +18,15 @@ Allows to explore behavior of combined tension zone with capture of the zone by 
 
 -, none
 
+
+***
+
+### Shrinking world
+
+Redefine a generation method to be able to discard demes filled purely by native individuals.
+
+Allows migration wave exploration.
+
+-, none
+
 ***
