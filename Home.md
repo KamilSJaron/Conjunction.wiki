@@ -39,20 +39,17 @@ Several examples can be found in repository [ConjunctionExamples](https://github
 
 ## Principles
 
-The environment for simulation is initiated as a set of demes, once the parameters are loaded. 
-Then, the simulation consists of three repetitively executed steps considered as one generation: 
+The initial situation of the simulation is a [[secondary contact]] of two distinct taxa with only endogenous factors acting against hybrids. The contact has three different [[spatial models]]. And finally the simulation consists of three repetitively executed steps considered as one generation: 
 
 1. [[migration]]
 2. [[selection]] of parents
 3. [[reproduction]].
 
-Migration is exchange of individuals between neighboring demes,
-but selection and reproduction are done independently in each deme. 
 These three steps are executed repeatedly until the desired number of generations is reached. 
 
 ## Implementation
 
-Hierarchically ordered classes [[Chromosome]], [[Individual]], [[Deme]] and [[World]] are implemented as core units of the program.
+Hierarchically ordered classes [[Chromosome]], [[Individual]], [[Deme]] and [[World]] are implemented as core units of the program. They are wrapped in class Simulation, that is handled directly from main of the program. Loading parameters is facilitated though class Setting Handler, which is just a lazy loader of settings.
 
 All random numbers are generated through the standard C++ pseudo random number generator with an initial seed defined by the user, using parameter `SEED`. Therefore, the reproducibility of every simulation is ensured.
 
