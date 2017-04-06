@@ -17,9 +17,9 @@ Specifies the name of output. If user specified parameters using vectors this in
 `hybridIndices`   |   Every line starts by an index of [[deme]] and it is followed by tab delimited hybrid indices of all [[individuals|individual]]. Demes are ordered according their position in the simulated grid of demes from the left to right. Columns of demes in case od 2d are resolved from the top deme to the bottom deme. This principle is applied every time an individual-wise output is saved.
 `hybridIndicesJunctions` | Hybrid indices and Number of junctions of all individuals (2 lines per deme)
 `complete` | Hybrid indices, Number of junctions and Heterozygocity of all individuals (3 lines per deme)
- `blocks`  | Every 2 lines represent sizes of blocks of 'A' and 'B' material respectively of one individual. Blocks are ordered from first to last chromosome (note, that individuals are diploid, hence there will be at least 2 values in those two lines). Complete sum of all the number from lines of one individual have to be equal to `NUMBERofCHROMOSOMES` * `LOCI` * 2.
+ `blocks`  | Each line represents a full genotype of an individual, this is the full information that is simulated. Details in [[block output]].
 `summary` | Saves the summary printed to standard output stream also to files
- `raspberrypi` | This is just fun mode under construction. Mode slows down the simulation (1 generation per second) and prints on the standard output RGB colors of 8x8 demes (required by definition). The stream can be used for real time visualization of the simulation on the grid of 64 LED attached to computer RasberryPi in the same network using [[this|https://bitbucket.org/Davydov/funpi]] interface.
+ `raspberrypi` | This is just fun mode. It slows down the simulation (1 generation per second) and prints on the standard output RGB colors of 8x8 demes (required by definition). The stream can be used for real time visualization of the simulation on the grid of 64 LED attached to computer RasberryPi in the same network using [[this|https://bitbucket.org/Davydov/funpi]] interface.
 
 `DELAY = 500`
 
