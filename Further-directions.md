@@ -1,12 +1,13 @@
 page containing a list of ideas (possibly sorted by relevance) for extension of the simulator in format:
 
-### name
+***
 
-what it is from technical point of view and what it requires to be implemented...
+### Resume simulation
 
-the question which could be answered using this extension
+The output [[block output]] contain full information of the simulated world (without parameters and passed generations). It would be useful to resume simulaiton using `block` file, setting file that produced that output and generation of resume. The problem is that SEED have to way to be restored, the only possibility to reproduce resumed simulation would be to define new seed for resumed simulation.
 
-branch for this extension, progress
+developed in local branch `load_blocks`.
+
 
 ***
 
@@ -16,8 +17,6 @@ Requires parametriazation of migration. It would be just extension of 0d case. U
 
 Allows to explore behavior of combined tension zone with capture of the zone by higher migration towards center.
 
--, none
-
 
 ***
 
@@ -26,7 +25,5 @@ Allows to explore behavior of combined tension zone with capture of the zone by 
 Redefine a generation method to be able to discard demes filled purely by native individuals.
 
 Allows migration wave exploration.
-
--, none
 
 ***
