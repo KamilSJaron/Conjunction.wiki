@@ -2,6 +2,14 @@ page containing a list of ideas (possibly sorted by relevance) for extension of 
 
 ***
 
+### Neutral loci
+
+====== REPLACE ME BY PROBLEM DESCRIPTION AND POTENTIAL SOLUTION ========
+
+will be developed in branch `netural`.
+
+***
+
 ### Resume simulation
 
 The output [[block output]] contain full information of the simulated world (without parameters and passed generations). It would be useful to resume simulaiton using `block` file, setting file that produced that output and generation of resume. The problem is that SEED have to way to be restored, the only possibility to reproduce resumed simulation would be to define new seed for resumed simulation.
