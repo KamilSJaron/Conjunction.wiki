@@ -1,14 +1,14 @@
-First of all, log is always printed to standard error stream, even when it reports successful generation, or parameter reading. The reason is to separated log of the process with the summary of simulation, which is printed to standard output stream.
+First of all, log of the simulation is always printed to standard error stream, even when success is reported. The reason is to separated log of the process with the [[summary]] of simulation, which is printed to standard output stream.
 
-The summary is printed in the end of every simulation and every time, when any output file is saved. Files can be saved using 4 parameters in [[setting]].
+The summary is printed in the end of every simulation and every time, when any output file is saved. Saved files are defined using four parameters in [[setting]]. Parameter
 
 `NUMBERofSAVES = 5`
 
-Specifies number of saves. The save is done every `NUMBERofGENERATIONS` / `NUMBERofSAVES` generations, if `DELAY` is not specified.
+specifies number of saves. The save is done every `NUMBERofGENERATIONS` / `NUMBERofSAVES` generations, if `DELAY` is not specified. Parameter
 
 `NAMEofOUTPUTfile = simul_out`
 
-Specifies the name of output. If user specified parameters using vectors this information will be added to the end of the filename as well as `.dat` sulfix. Latter the sulfix might be dependent on parameter `TYPEofOUTPUTfile`, but so far it is always generic `.dat`.
+specifies the name of output. If user specified parameters using vectors this information will be added to the end of the filename as well as `.tsv` sulfix. Latter the sulfix might be dependent on parameter `TYPEofOUTPUTfile`, but so far it is always generic `.tsv`.
 
 `TYPEofOUTPUTfile = summary`
 
@@ -25,4 +25,4 @@ Specifies the name of output. If user specified parameters using vectors this in
 
 Allows to delay the start of saving files. Then the save will be done every (`NUMBERofGENERATIONS` - `DELAY`) / `NUMBERofSAVES` generations. If number is not round, it is rounded down, but the final save is done after the last generation anyway.
 
-Hint: If you can set `NUMBERofSAVES = 0`, if you with to work only with statistics of demes printed to error stream in the end of every simulation.
+Hint: You can set empty `NAMEofOUTPUTfile = `, if you wish to work only with statistics of demes printed to standard output.
