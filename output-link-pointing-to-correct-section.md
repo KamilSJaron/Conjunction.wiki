@@ -1,6 +1,6 @@
 First of all, log of the simulation is always printed to standard error stream, even when success is reported. The reason is to separated log of the process with the [[summary]] of simulation, which is printed to standard output stream.
 
-The summary is printed in the end of every simulation and every time, when any output file is saved. Saved files are defined using four parameters in [[setting]]. Parameter
+The summary is printed in the end of every simulation and every time, when any output file is saved. Saved files are defined using four parameters in [[setting|setting#output-setting]]. Parameter
 
 `NUMBERofSAVES = 5`
 
