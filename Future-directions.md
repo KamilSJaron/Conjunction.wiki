@@ -53,6 +53,12 @@ If the global parameters lead to maintenance rather than collapse, and the major
 
 will be developed in branch `netural`.
 
+Implementation constrains: 
+ - selected loci have to be: (LOCI - SELECTED_LOCI) % (SELECTED_LOCI - 2) == 0 to ensure correct distribution of selected loci over the chromosome.
+ - selected loci is a feature of every individual (maybe should be moved to every loci)
+ - method countB of Chromosome got overloaded, if number of selected loci is specified, it should computed number of selected B loci. It is not implemented yet, I have not figured out how to correctly iterated though blocks. This probably require remembering position on chromosome (which was not required before).
+
+
 ***
 
 ### Resume simulation
