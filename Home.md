@@ -13,10 +13,10 @@ make
 should compile the simulator. The binary of the simulator is now prepared to use. If you want the simulator to be installed in your system, move binary to one of folders included in environmental variable `PATH`, for instance
 
 ```sh
-sudo mv conjunction /usr/local/bin/
+sudo make install
 ```
 
-or add path to simulator in `PATH` (you have to replace `<path_to_simulator>` by the actual path to conjunction)
+or alternatively add path to simulator in `PATH` (you have to replace `<path_to_simulator>` by the actual path to conjunction)
 
 ```sh
 export PATH=$PATH:<path_to_simulator>
@@ -31,11 +31,11 @@ The filename of the [[setting]] is the only parameter that `conjunction` binary 
 conjunction [setting.txt] 1> sim_summary.out 2> sim_log.err
 ```
 
-The log is printed to standard error stream (`sim_log.err`), the summary of simulation is printed to standard output stream (`sim_summary.out`). Detailed outputs are saved to files according to the setting.
+The log is printed to standard error stream (`sim_log.err`), the summary of simulation is printed to standard output stream (`sim_summary.out`). Detailed outputs can be saved to files according, check [[Simulation output|The simulation output]] for details.
 
-The output can be easily parsed in [[R|http://www.r-project.org/]] using package [ConjunctionStats](https://github.com/KamilSJaron/ConjunctionStats)
+The output can be parsed in [[R|http://www.r-project.org/]] using package [ConjunctionStats](https://github.com/KamilSJaron/ConjunctionStats). The package is far from being perfect, especially estimation of width of hybrid zones does not work as desired, but it can be very helpful to load simulation output to R.
 
-Several examples can be found in repository [ConjunctionExamples](https://github.com/KamilSJaron/ConjunctionExamples). Examples are simulations with known analytical results, therefore it serves as verification of the correct implementation of Conjunction.
+Several use cases and sanity tests can be found in repository [ConjunctionExamples](https://github.com/KamilSJaron/ConjunctionExamples). Some of the examples are simulations with known analytical results, therefore it serves as verification of the correct implementation of Conjunction.
 
 ## Principles
 
