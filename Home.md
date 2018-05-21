@@ -1,6 +1,6 @@
 # Conjunction
 
- is simulator of secondary **con**tact based on Fisher's **junction** representation of genome admixture written in [[C++|http://en.wikipedia.org/wiki/C%2B%2B]]. This project has started as [[master project|http://is.muni.cz/th/376090/prif_m/thesis_jaron_zadani.pdf]] called forsim (forward simulator). The body of thesis is written in English, but official pages at the beginning are according to rules of Masaryk University in Czech.
+ is simulator of secondary **con**tact based on Fisher's **junction** representation of genome admixture written in [[C++|http://en.wikipedia.org/wiki/C%2B%2B]]. 
 
 ## Install
 
@@ -54,3 +54,7 @@ Hierarchically ordered classes [[Chromosome]], [[Individual]], [[Deme]] and [[Wo
 All random numbers are generated through the standard C++ pseudo random number generator with an initial seed defined by the user, using parameter `SEED`. Therefore, the reproducibility of every simulation is ensured.
 
 The test is executed by `make test`. It is not complete, only several tests are implemented in `./test/*.cpp`. I do not require to implement a test for every function, however changes of the code should not broke tests which are currently passing and all basic functions which are repetitively used should have a test.
+
+## History
+
+This project has started as [[master project|http://is.muni.cz/th/376090/prif_m/thesis_jaron_zadani.pdf]] called forsim (forward simulator). The body of thesis is written in English, but official pages at the beginning are according to rules of Masaryk University.
