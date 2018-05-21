@@ -56,7 +56,7 @@ specifies how many times should be every simulation performed. Every replicate w
 
 ## Output setting
 
-The summary and log will be always printed to standard output stream and the standard error stream respectively. However, various types of [[output]] could be captured during the time of simulation using following parameters.
+The summary and log will be always printed to standard output stream and the standard error stream respectively. However, various types of [[simulation output]] could be captured during the time of simulation using following parameters.
 
 ```NUMBERofSAVES = <int>```
 
