@@ -31,7 +31,7 @@ The filename of the [[setting]] is the only parameter that `conjunction` binary 
 conjunction [setting.txt] 1> sim_summary.out 2> sim_log.err
 ```
 
-The log is printed to standard error stream (`sim_log.err`), the summary of simulation is printed to standard output stream (`sim_summary.out`). Detailed outputs can be saved to files according, check [[Simulation output|The simulation output]] for details.
+The log is printed to standard error stream (`sim_log.err`), the summary of simulation is printed to standard output stream (`sim_summary.out`). Detailed outputs can be saved to files according, check [[Simulation output]] for details.
 
 The output can be parsed in [[R|http://www.r-project.org/]] using package [ConjunctionStats](https://github.com/KamilSJaron/ConjunctionStats). The package is far from being perfect, especially estimation of width of hybrid zones does not work as desired, but it can be very helpful to load simulation output to R.
 
@@ -39,13 +39,13 @@ Several use cases and sanity tests can be found in repository [ConjunctionExampl
 
 ## Principles
 
-The initial situation of the simulation is a [[secondary contact]] of two distinct taxa with only endogenous factors acting against hybrids. The contact has three different [[spatial models]]. And finally the simulation consists of three repetitively executed steps considered as one generation: 
+The initial situation of the simulation is a [[secondary contact]] of two distinct taxa with only endogenous factors acting against hybrids. The contact has three different spatial models. The simulation consists of three repetitively executed steps considered as one generation: 
 
 1. [[migration]]
 2. [[selection]] of parents
 3. [[reproduction]].
 
-These three steps are executed repeatedly until the desired number of generations is reached. 
+These three steps are executed repeatedly until the desired number of generations is reached. The output is printed/saved always after the third step. Order of events matter!
 
 ## Implementation
 
