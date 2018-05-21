@@ -18,6 +18,7 @@ specifies the name of output. If user specified parameters using vectors this in
 `hybridIndicesJunctions` | Hybrid indices and Number of junctions of all individuals (2 lines per deme)
 `complete` | Hybrid indices, Number of junctions and Heterozygocity of all individuals (3 lines per deme)
  `blocks`  | Each line represents a full genotype of an individual, this is the full information that is simulated. Details in [[block output]].
+`backtrace` | Each line represents an individual per generation, tracking parents and recombination events allowing to reconstruct full coalescence. Details are in page [[Backtrace output]].
 `summary` | Saves the summary printed to standard output stream also to files
  `raspberrypi` | This is just fun mode. It slows down the simulation (1 generation per second) and prints on the standard output RGB colors of 8x8 demes (required by definition). The stream can be used for real time visualization of the simulation on the grid of 64 LED attached to computer RasberryPi in the same network using [[this|https://bitbucket.org/Davydov/funpi]] interface.
 
