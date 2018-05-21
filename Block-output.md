@@ -1,5 +1,3 @@
-## Block output
-
 defined by keyword `blocks` is the representation of full genotype information of every individual. The output file is a `.tsv` file, where each line is an individual present in a `DEME`. The first column represent `DEME` of origin of an individual. All the rest of columns represent chromosome hoplotype (encoding explained bellow). Currently simulations are diploid, therefore each chromosome have representation of both haplotypes (h0 and h1), however the order of haplotypes is by nature of simulation completely arbitrary. Every file contains a following header
 
 ```
